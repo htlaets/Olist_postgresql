@@ -166,7 +166,7 @@ psql -U postgres -d olist_ecommerce -f sql/analysis/05_rfm_segmentation.sql
 - **DML:** массовая загрузка через COPY, TRUNCATE с CASCADE
 - **Агрегации:** GROUP BY, HAVING, ROLLUP
 - **Оконные функции:** RANK, DENSE_RANK, NTILE, LEAD, LAG, FIRST_VALUE, PERCENT_RANK, CUME_DIST, оконные фреймы (ROWS BETWEEN)
-- **CTE:** обычные, многоуровневые, рекурсивные (WITH RECURSIVE)
+- **CTE:** обычные, многоуровневые, рекурсивные  (RECURSIVE)
 - **Операции над множествами:** UNION ALL
 - **Подзапросы:** коррелированные (и почему их избегать), скалярные
 - **Дата/время:** DATE_TRUNC, EXTRACT, INTERVAL, перевод в секунды через EPOCH, PERCENTILE_CONT
